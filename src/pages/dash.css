@@ -1,0 +1,14 @@
+body{
+    background-color: #F9F9F9;
+}
+.dashboard{
+    display: flex;
+}
+.leftNavbar{
+    width: 300px;
+    height: 100vh;
+    background-color: #45484B;
+}
+.title{
+    margin-left: 20px;
+}
